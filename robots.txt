@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zaheerarshad.github.io/Tools-Website/sitemap.xml
